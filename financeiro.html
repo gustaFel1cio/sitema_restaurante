@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Financeiro - Sistema Restaurante</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="financeiro.css">
+    <link rel="stylesheet" href="movimentacoes.css">
+    <link rel="icon" href="./assets/favicon.ico" type="image/x-icon">
+
+</head>
+
+<body>
+
+<div class="conteudo">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg top-menu">
+        <div class="container-fluid">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                Sistema Restaurante
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Principal</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="produtos.html">Produtos</a>
+                    </li>
+
+                
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="financeiro.html">
+                            Financeiro
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="pedidos.html">Pedidos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="relatorio.html">Relatórios</a>
+                    </li>
+
+                
+
+                </ul>
+
+                <ul class="navbar-nav ms-auto align-items-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-person-circle"></i>
+                            Admin
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-danger" href="index.html">
+                            <i class="bi bi-box-arrow-right"></i>
+                            Sair
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- MARCA D'ÁGUA -->
+    <div class="watermark">
+        <img src="img.png" alt="Logo">
+    </div>
+
+    <!-- CONTEÚDO FINANCEIRO -->
+    <main class="financeiro-container">
+
+        <!-- CABEÇALHO -->
+        <section class="financeiro-header">
+
+            <div>
+                <h2>Gestão Financeira</h2>
+                <p>Controle financeiro e administrativo do restaurante.</p>
+            </div>
+
+            <div class="financeiro-data">
+                <i class="bi bi-calendar3"></i>
+                <span id="dataAtual"></span>
+            </div>
+
+        </section>
+
+        <!-- INDICADORES -->
+        <section class="row g-3 mb-4">
+
+            <div class="col-xl-3 col-md-6">
+                <div class="finance-card">
+                    <div class="finance-card-top">
+                        <span>Faturamento</span>
+                        <i class="bi bi-cash-stack icon-green"></i>
+                    </div>
+                    <h3 id="totalFaturamento">R$ 0,00</h3>
+                    <small>Vendas registradas no período</small>
+                </div>
+            </div>
+
+            <div class="col-xl-3 col-md-6">
+                <div class="finance-card">
+                    <div class="finance-card-top">
+                        <span>Recebimentos</span>
+                        <i class="bi bi-wallet2 icon-blue"></i>
+                    </div>
+                    <h3 id="totalRecebimentos">R$ 0,00</h3>
+                    <small>Valores efetivamente recebidos</small>
+                </div>
+            </div>
+
+            <div class="col-xl-3 col-md-6">
+                <div class="finance-card">
+                    <div class="finance-card-top">
+                        <span>Despesas</span>
+                        <i class="bi bi-graph-down-arrow icon-red"></i>
+                    </div>
+                    <h3 id="totalDespesas">R$ 0,00</h3>
+                    <small>Despesas registradas no período</small>
+                </div>
+            </div>
+
+            <div class="col-xl-3 col-md-6">
+                <div class="finance-card">
+                    <div class="finance-card-top">
+                        <span>Resultado estimado</span>
+                        <i class="bi bi-bar-chart-line icon-purple"></i>
+                    </div>
+                    <h3 id="resultadoFinanceiro">R$ 0,00</h3>
+                    <small>Receitas menos custos e despesas considerados</small>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- NAVEGAÇÃO FINANCEIRA -->
+        <section class="finance-nav">
+
+            <a href="#visaoGeral" class="finance-nav-item active">
+                <i class="bi bi-grid"></i>
+                Visão geral
+            </a>
+
+            <a href="#movimentacoes" class="finance-nav-item">
+                <i class="bi bi-arrow-left-right"></i>
+                Movimentações
+            </a>
+
+            <a href="#contasPagar" class="finance-nav-item">
+                <i class="bi bi-receipt"></i>
+                Contas a pagar
+            </a>
+
+            <a href="#contasReceber" class="finance-nav-item">
+                <i class="bi bi-cash-coin"></i>
+                Contas a receber
+            </a>
+
+        
+        </section>
+
+        <!-- VISÃO GERAL -->
+        <section id="visaoGeral" class="finance-section">
+
+            <div class="finance-section-header">
+                <div>
+                    <h4>Visão geral</h4>
+                    <p>Acompanhamento da situação financeira.</p>
+                </div>
+            </div>
+
+            <div class="row g-3">
+
+                <!-- RESUMO -->
+                <div class="col-lg-8">
+
+                    <div class="finance-panel">
+
+                        <h5>Resumo financeiro</h5>
+
+                        <div class="resumo-linha">
+                            <span>Entradas</span>
+                            <strong id="resumoEntradas">R$ 0,00</strong>
+                        </div>
+
+                        <div class="resumo-linha">
+                            <span>Saídas</span>
+                            <strong id="resumoSaidas">R$ 0,00</strong>
+                        </div>
+
+                        <div class="resumo-linha">
+                            <span>Contas pendentes</span>
+                            <strong id="resumoPendencias">R$ 0,00</strong>
+                        </div>
+
+                        <hr>
+
+                        <div class="resumo-linha resumo-total">
+                            <span>Saldo das movimentações</span>
+                            <strong id="saldoMovimentacoes">R$ 0,00</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CONTAS -->
+                <div class="col-lg-4">
+
+                    <div class="finance-panel">
+
+                        <h5>Contas pendentes</h5>
+
+                        <div class="conta-resumo">
+                            <div>
+                                <span>A pagar</span>
+                                <h4 id="quantidadePagar">0</h4>
+                            </div>
+                            <i class="bi bi-arrow-up-circle text-danger"></i>
+                        </div>
+
+                        <hr>
+
+                        <div class="conta-resumo">
+                            <div>
+                                <span>A receber</span>
+                                <h4 id="quantidadeReceber">0</h4>
+                            </div>
+                            <i class="bi bi-arrow-down-circle text-success"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+                <!-- MOVIMENTAÇÕES -->
+        <section id="movimentacoes" class="finance-section">
+
+            <div class="mov-header">
+                <div>
+                    <h2>Movimentações</h2>
+                    <p>Controle todas as entradas e saídas do restaurante.</p>
+                </div>
+
+                <button
+                    type="button"
+                    class="btn-mov-novo"
+                    onclick="abrirModalMovimentacao()"
+                >
+                    <i class="bi bi-plus-lg"></i>
+                    Nova movimentação
+                </button>
+            </div>
+
+            <!-- Indicadores -->
+            <div class="mov-indicadores">
+
+                <div class="mov-card">
+                    <span>Total de entradas</span>
+                    <h3 id="movTotalEntradas">R$ 0,00</h3>
+                </div>
+
+                <div class="mov-card">
+                    <span>Total de saídas</span>
+                    <h3 id="movTotalSaidas">R$ 0,00</h3>
+                </div>
+
+                <div class="mov-card">
+                    <span>Saldo do período</span>
+                    <h3 id="movSaldo">R$ 0,00</h3>
+                </div>
+
+                <div class="mov-card">
+                    <span>Registros</span>
+                    <h3 id="movQuantidade">0</h3>
+                </div>
+
+            </div>
+
+            <!-- Filtros -->
+            <div class="mov-filtros">
+
+                <input
+                    type="text"
+                    id="movBusca"
+                    placeholder="Pesquisar descrição..."
+                >
+
+                <select id="movFiltroTipo">
+                    <option value="">Todos os tipos</option>
+                    <option value="entrada">Entradas</option>
+                    <option value="saida">Saídas</option>
+                </select>
+
+                <input type="date" id="movDataInicio">
+
+                <input type="date" id="movDataFim">
+
+                <button onclick="carregarMovimentacoes()">
+                    <i class="bi bi-search"></i>
+                    Filtrar
+                </button>
+
+                <button
+                    class="btn-mov-limpar"
+                    onclick="limparFiltrosMovimentacoes()"
+                >
+                    Limpar
+                </button>
+
+            </div>
+
+            <!-- Tabela -->
+            <div class="mov-tabela-container">
+
+                <table class="table table-hover align-middle">
+
+                    <thead>
+                        <tr>
+                            <th>Data</th>
+                            <th>Descrição</th>
+                            <th>Categoria</th>
+                            <th>Origem</th>
+                            <th>Forma de pagamento</th>
+                            <th>Tipo</th>
+                            <th>Valor</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+
+                    <!-- ID utilizado pelo movimentacoes.js -->
+                    <tbody id="tabelaMovimentacoesCadastro">
+                        <tr>
+                            <td colspan="8" class="text-center">
+                                Carregando movimentações...
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- MODAL DE CADASTRO -->
+        <div class="modal fade" id="modalMovimentacao" tabindex="-1">
+
+            <div class="modal-dialog modal-dialog-centered">
+
+                <div class="modal-content">
+
+                    <div class="modal-header">
+
+                        <h5
+                            class="modal-title"
+                            id="tituloModalMovimentacao"
+                        >
+                            Nova movimentação
+                        </h5>
+
+                        <button
+                            type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"
+                        ></button>
+
+                    </div>
+
+                    <form id="formMovimentacao">
+
+                        <div class="modal-body">
+
+                            <input type="hidden" id="movId">
+
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Tipo de movimentação
+                                </label>
+
+                                <select
+                                    class="form-select"
+                                    id="movTipo"
+                                    required
+                                >
+                                    <option value="">Selecione</option>
+                                    <option value="entrada">Entrada</option>
+                                    <option value="saida">Saída</option>
+                                </select>
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Descrição
+                                </label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="movDescricao"
+                                    maxlength="150"
+                                    placeholder="Ex.: Compra de ingredientes"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Categoria
+                                </label>
+
+                                <select
+                                    class="form-select"
+                                    id="movCategoria"
+                                    required
+                                >
+                                    <option value="">
+                                        Selecione o tipo primeiro
+                                    </option>
+                                </select>
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Valor (R$)
+                                </label>
+
+                                <input
+                                    type="number"
+                                    class="form-control"
+                                    id="movValor"
+                                    min="0.01"
+                                    step="0.01"
+                                    placeholder="0,00"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Data da movimentação
+                                </label>
+
+                                <input
+                                    type="date"
+                                    class="form-control"
+                                    id="movData"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Forma de pagamento
+                                </label>
+
+                                <select
+                                    class="form-select"
+                                    id="movFormaPagamento"
+                                    required
+                                >
+                                    <option value="">Selecione</option>
+                                    <option value="Dinheiro">Dinheiro</option>
+                                    <option value="Pix">Pix</option>
+                                    <option value="Cartão de débito">
+                                        Cartão de débito
+                                    </option>
+                                    <option value="Cartão de crédito">
+                                        Cartão de crédito
+                                    </option>
+                                    <option value="Transferência">
+                                        Transferência
+                                    </option>
+                                    <option value="Boleto">Boleto</option>
+                                    <option value="Outro">Outro</option>
+                                </select>
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Observações
+                                </label>
+
+                                <textarea
+                                    class="form-control"
+                                    id="movObservacao"
+                                    rows="3"
+                                    placeholder="Informações adicionais..."
+                                ></textarea>
+
+                            </div>
+
+
+                            <div
+                                id="movErro"
+                                class="alert alert-danger d-none"
+                            ></div>
+
+                        </div>
+
+
+                        <div class="modal-footer">
+
+                            <button
+                                type="button"
+                                class="btn btn-secondary"
+                                data-bs-dismiss="modal"
+                            >
+                                Cancelar
+                            </button>
+
+                            <button
+                                type="submit"
+                                class="btn btn-danger"
+                                id="btnSalvarMovimentacao"
+                            >
+                                Salvar movimentação
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+   
+
+                <!-- CONTAS A PAGAR E RECEBER -->
+        <section class="row g-3 finance-section">
+
+            <div class="col-lg-6" id="contasPagar">
+
+                <div class="finance-panel h-100">
+
+                    <div class="finance-section-header">
+                        <div>
+                            <h4>Contas a pagar</h4>
+                            <p>Obrigações e vencimentos.</p>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+
+                        <table class="table align-middle">
+
+                            <thead>
+                                <tr>
+                                    <th>Descrição</th>
+                                    <th>Vencimento</th>
+                                    <th>Valor</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="tabelaContasPagar">
+                                <tr>
+                                    <td colspan="3" class="text-center text-muted py-3">
+                                        Nenhuma conta cadastrada.
+                                    </td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-6" id="contasReceber">
+
+                <div class="finance-panel h-100">
+
+                    <div class="finance-section-header">
+                        <div>
+                            <h4>Contas a receber</h4>
+                            <p>Valores pendentes de recebimento.</p>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+
+                        <table class="table align-middle">
+
+                            <thead>
+                                <tr>
+                                    <th>Descrição</th>
+                                    <th>Vencimento</th>
+                                    <th>Valor</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="tabelaContasReceber">
+                                <tr>
+                                    <td colspan="3" class="text-center text-muted py-3">
+                                        Nenhuma conta cadastrada.
+                                    </td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+<!-- BOOTSTRAP -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<!-- VERIFICAÇÃO DE LOGIN E DATA -->
+<script>
+
+    const funcionario = localStorage.getItem("funcionario");
+
+    if (!funcionario) {
+        window.location.href = "login.html";
+    }
+
+    document.getElementById("dataAtual").textContent =
+        new Date().toLocaleDateString("pt-BR");
+
+</script>
+
+
+<!-- SCRIPTS DO FINANCEIRO -->
+<script src="scripts/financeiro.js"></script>
+<script src="scripts/contas.js"></script>
+<script src="scripts/movimentacoes.js"></script>
+
+
+</body>
+</html>

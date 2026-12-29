@@ -1,0 +1,323 @@
+
+/* =========================================
+   FINANCEIRO - ESTRUTURA GERAL
+========================================= */
+
+.financeiro-container {
+    padding: 30px;
+    max-width: 1600px;
+    margin: auto;
+}
+
+.financeiro-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.financeiro-header h2 {
+    color: #333;
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.financeiro-header p,
+.finance-section-header p {
+    color: #888;
+    font-size: 13px;
+    margin: 0;
+}
+
+.financeiro-data {
+    background: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.06);
+    color: #555;
+    font-size: 13px;
+}
+
+/* =========================================
+   CARDS FINANCEIROS
+========================================= */
+
+.finance-card {
+    background: white;
+    border-radius: 12px;
+    padding: 22px;
+    height: 100%;
+    box-shadow: 0 2px 12px rgba(0,0,0,.05);
+    border: 1px solid #eee;
+    transition: .2s;
+}
+
+.finance-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,.09);
+}
+
+.finance-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #777;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.finance-card-top i {
+    font-size: 25px;
+}
+
+.finance-card h3 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #333;
+    margin: 18px 0 5px;
+}
+
+.finance-card small {
+    color: #999;
+    font-size: 11px;
+}
+
+/* =========================================
+   NAVEGAÇÃO FINANCEIRA
+========================================= */
+
+.finance-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.05);
+}
+
+.finance-nav-item {
+    text-decoration: none;
+    color: #666;
+    padding: 11px 15px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.finance-nav-item i {
+    margin-right: 5px;
+}
+
+.finance-nav-item:hover,
+.finance-nav-item.active {
+    background: #a10d0d;
+    color: white;
+}
+
+/* =========================================
+   SEÇÕES
+========================================= */
+
+.finance-section {
+    margin-bottom: 25px;
+    scroll-margin-top: 85px;
+}
+
+.finance-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.finance-section-header h4 {
+    color: #333;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+/* =========================================
+   PAINÉIS
+========================================= */
+
+.finance-panel {
+    background: white;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,.05);
+    border: 1px solid #eee;
+}
+
+.finance-panel h5 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   RESUMO FINANCEIRO
+========================================= */
+
+.resumo-linha {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 0;
+    border-bottom: 1px solid #eee;
+    color: #666;
+    font-size: 13px;
+}
+
+.resumo-linha strong {
+    color: #333;
+    font-size: 14px;
+}
+
+.resumo-total {
+    border-bottom: none;
+    padding-top: 18px;
+}
+
+.resumo-total strong {
+    color: #198754;
+    font-size: 19px;
+}
+
+/* =========================================
+   CONTAS
+========================================= */
+
+.conta-resumo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.conta-resumo span {
+    color: #888;
+    font-size: 12px;
+}
+
+.conta-resumo h4 {
+    font-weight: 700;
+    color: #333;
+    margin: 5px 0 0;
+}
+
+.conta-resumo i {
+    font-size: 27px;
+}
+
+/* =========================================
+   TABELAS
+========================================= */
+
+.finance-panel .table {
+    margin-bottom: 0;
+}
+
+.finance-panel .table thead th {
+    background: #f8f8f8;
+    color: #777;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 14px;
+    white-space: nowrap;
+}
+
+.finance-panel .table tbody td {
+    font-size: 12px;
+    color: #555;
+    padding: 14px;
+}
+
+/* =========================================
+   BOTÕES
+========================================= */
+
+.btn-financeiro {
+    background: #a10d0d;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 9px 15px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.btn-financeiro:hover {
+    background: #850909;
+    color: white;
+}
+
+/* =========================================
+   FLUXO DE CAIXA
+========================================= */
+
+.caixa-indicador {
+    background: #f8f8f8;
+    padding: 18px;
+    border-radius: 9px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.caixa-indicador span {
+    color: #888;
+    font-size: 12px;
+}
+
+.caixa-indicador strong {
+    font-size: 19px;
+    color: #333;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .financeiro-container {
+        padding: 18px 12px;
+    }
+
+    .financeiro-header h2 {
+        font-size: 22px;
+    }
+
+    .finance-card {
+        padding: 17px;
+    }
+
+    .finance-card h3 {
+        font-size: 21px;
+    }
+
+    .finance-nav {
+        gap: 5px;
+    }
+
+    .finance-nav-item {
+        padding: 9px 10px;
+        font-size: 11px;
+    }
+
+    .finance-panel {
+        padding: 15px;
+    }
+
+}

@@ -1,0 +1,312 @@
+
+    body{
+    margin:0;
+    background:#f5f5f5;
+    overflow-x:hidden;
+}
+
+.watermark{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    z-index:0;
+    pointer-events:none;
+}
+
+.watermark img{
+    margin-top: 110px;
+    width:450px;      /* tamanho da logo */
+    opacity:0.05;     /* transparência */
+    user-select:none;
+}
+
+.conteudo{
+    position:relative;
+    z-index:1;
+}
+
+        /* ============================
+   NAVBAR
+============================ */
+
+.top-menu{
+    background: linear-gradient(90deg,#ffffff);
+    height:60px;
+    border-bottom:none;
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+    padding:0 20px;
+}
+
+.navbar-brand{
+    color:#940000 !important;
+    font-size:22px;
+    font-weight:700;
+}
+
+.navbar-brand:hover{
+    color:#9c0000;
+}
+
+.navbar-nav .nav-link{
+
+    color: #9c0000!important;
+
+    font-size:14px;
+    font-weight:600;
+
+    padding:20px 15px;
+
+    transition:.3s;
+
+    border-bottom:3px solid transparent;
+
+}
+
+.navbar-nav .nav-link:hover{
+
+    color:#9c0000!important;
+
+    background:rgba(255,255,255,.08);
+
+    border-bottom:3px solid #ffc107;
+
+}
+
+.navbar-nav .nav-link.active{
+
+    color:#9c0000!important;
+
+    border-bottom:3px solid #ffc107;
+
+}
+
+.navbar-toggler{
+
+    border:none;
+
+}
+
+.navbar-toggler:focus{
+
+    box-shadow:none;
+
+}
+
+.navbar-toggler-icon{
+
+    filter:invert(1);
+
+}
+
+        .navbar-nav .nav-link{
+            color:#1b3c77;
+            font-weight:600;
+            font-size:14px;
+            text-transform:uppercase;
+        }
+
+        .atalhos{
+            background:#fff;
+            border-bottom:1px solid #ddd;
+            display:flex;
+            flex-wrap:wrap;
+            gap:10px;
+            padding:12px;
+        }
+
+        .atalho{
+            width:95px;
+            text-align:center;
+            text-decoration:none;
+            color:#333;
+            padding:8px;
+            border-radius:8px;
+            transition:.2s;
+        }
+
+        .atalho:hover{
+            background:#f1f1f1;
+            transform:translateY(-2px);
+        }
+
+        .atalho i{
+            font-size:20px;
+            margin-bottom:6px;
+            display:block;
+           
+         
+        }
+
+        .atalho span{
+            font-size:12px;
+            font-weight:600;
+        }
+
+        .icon-blue{color:#0d6efd;}
+        .icon-yellow{color:#ffc107;}
+        .icon-green{color:#198754;}
+        .icon-red{color:#dc3545;}
+        .icon-purple{color:#6f42c1;}
+        .icon-orange{color:#fd7e14;}
+
+        .btn-pedido{
+
+    background:#a10d0d;
+
+    color:#fff;
+
+    border:none;
+
+    border-radius:8px;
+
+    padding:8px 18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    border-color: #f1f1f1;
+
+}
+
+.btn-pedido:hover{
+
+    background:#fdfdfd;
+
+    transform:translateY(-2px);
+
+    color: #9c0000;
+
+    border-color: #9c0000;
+}
+
+.comanda-overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.6);
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    z-index: 2000;
+}
+
+.comanda-overlay.ativa {
+    display: flex;
+}
+
+.comanda {
+    width: 420px;
+    max-width: 90%;
+
+    background: white;
+
+    border-radius: 12px;
+
+    padding: 25px;
+
+    box-shadow: 0 10px 40px rgba(0,0,0,.3);
+}
+
+.comanda-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.comanda-header button {
+    border: none;
+    background: none;
+
+    font-size: 30px;
+
+    cursor: pointer;
+}
+
+.comanda-total {
+    display: flex;
+
+    justify-content: space-between;
+
+    font-size: 20px;
+}
+
+@media print {
+
+    /* Esconde toda a página */
+    body * {
+        visibility: hidden !important;
+    }
+
+    /* Mostra somente a comanda */
+    #modalComanda,
+    #modalComanda * {
+        visibility: visible !important;
+    }
+
+    /* Posiciona a comanda */
+    #modalComanda {
+        position: absolute !important;
+        left: 0 !important;
+        top: 0 !important;
+
+        width: 100% !important;
+        height: auto !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        background: white !important;
+    }
+
+    /* Tamanho da comanda */
+    #modalComanda .modal-dialog {
+        width: 100% !important;
+        max-width: 400px !important;
+        margin: 0 auto !important;
+    }
+
+    /* Remove aparência de modal */
+    #modalComanda .modal-content {
+        border: none !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+    }
+
+    /* Esconde o botão X */
+    #modalComanda .btn-close {
+        display: none !important;
+    }
+
+    /* 🚨 ESCONDE FECHAR, IMPRIMIR E FINALIZAR */
+    #modalComanda .modal-footer {
+        display: none !important;
+    }
+
+    /* Remove limite da lista de produtos */
+    #comandaItens {
+        max-height: none !important;
+        overflow: visible !important;
+    }
+
+    /* Cabeçalho */
+    #modalComanda .modal-header {
+        background: white !important;
+        color: black !important;
+        border-bottom: 1px dashed black !important;
+    }
+
+    #modalComanda .modal-title {
+        color: black !important;
+    }
+
+    /* Corpo */
+    #modalComanda .modal-body {
+        padding: 15px !important;
+    }
+
+}

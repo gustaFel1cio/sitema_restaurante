@@ -1,0 +1,6 @@
+> Instalar git 
+> Reiniciar PC
+> Vincular VScode - Github
+> Criar repositório no github
+> Clonar repositório -> git clone (link do reporitório git)
+> Entrar na pasta (via Vscode), onde o repositório foi clonado

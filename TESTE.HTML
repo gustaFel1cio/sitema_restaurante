@@ -1,0 +1,682 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<META http-equiv=Content-Type content="text/html; charset=windows-1252">
+<META http-equiv=Content- content="text/html; charset=iso-8859-1" Type>
+<link href="style/960.css" rel="stylesheet" type="text/css" />
+<link href="style/reset.css" rel="stylesheet" type="text/css" />
+<link href="style/style.css" rel="stylesheet" type="text/css" />
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<script type="text/javascript" src="js/scripts.js" ></script>
+<!--<link href="style/demo.css" rel="stylesheet" type="text/css" /> -->
+
+<script type="text/javascript">
+function UR_Start() 
+{
+	UR_Nu = new Date;
+	UR_Indhold = showFilled(UR_Nu.getHours()) + ":" + showFilled(UR_Nu.getMinutes()) + ":" + showFilled(UR_Nu.getSeconds());
+	document.getElementById("ur").innerHTML = UR_Indhold;
+	setTimeout("UR_Start()",10000);
+}
+function showFilled(Value) 
+{
+	return (Value > 9) ? "" + Value : "0" + Value;
+}
+</script>
+
+<title>::. Santa Casa .::</title>
+    <script src="table/jquery.min.js"></script>
+    <script src="table/jquery.tablesorter.min.js"></script>
+    <script src="table/jquery.tablesorter.pager.js"></script>
+	<link rel="stylesheet" href="table/custom.css" media="screen" />
+</head>
+<body onLoad="UR_Start();" style="overflow-x: hidden;" topmargin="0" leftmargin="0" rightmargin="0" bottommargin="0">
+	
+<div style="width:100%; position:fixed; z-index:0;z-index:0; left: 0px; top: -1px; background:#FFFFFF; ">
+    <div  align="left" style=" background:#FFFFFF; height:50px; width:190px;  float:left;">
+    	<img style="margin-top:8px; margin-left:10px; " src="imagens/logo.png" height="40">
+    </div>
+    <div  align="left" style=" background:#FFFFFF; height:50px; width:600px; margin-top:7px; float:left;">
+        <span style="font-size:11px;">Bem vindo(a),&nbsp;</span><label class="labelRed">1788 -Gustavo Felicio Rodrigues Silva</label><br/>
+        <span style="font-size:11px;">Data Hora,&nbsp;</span><label class="labelRed" > 09/12/2026 </label><label class="labelRed" id="ur"></label><br/>
+        <span style="font-size:11px;">Sistema,&nbsp;</span><label class="labelRed"> Portal do Servi&ccedil;o de Manuten&ccedil;&atilde;o Eletr&ocirc;nica </label>
+    </div><style type="text/css">
+.areaMenu .abaAtivaMenu    { background-image: url('imagens/fontes/abaAtivaMeio.png'); text-align:center; }
+.areaMenu .abaAtivaMenuPainel    { background-image: url('imagens/fontes/abaAtivaMeioPainel.png'); }
+.areaMenu .abaInativaMenu  { background-image: url('imagens/fontes/abaInativaMeio.png');  text-align:center; }
+.areaMenu                  { background-image: url('imagens/fontes/fundoAba.png'); width: 100% }
+.areaMenu                  { background:  url('imagens/fontes/fundoAba.png') repeat-x; width: 100%; height:28px;  }
+.label                  { color: '#535973'; font-family: 'verdana'; font-size:7pt ; font-weight: bolder }
+.labelRed               { text-align: 'left';color: #D92D27; font-family: 'verdana'; font-size:7pt ; font-weight: bolder }
+</style>
+<br/>
+<br/>
+<br/>
+<br/>
+
+    <div align="right" class="areaMenu">
+    
+    <div style="float:right;"><img  src="imagens/fontes/abaInativaDir.png"></div><div style="float:right; height:100%;" class="abaInativaMenu"><div style="width:90px;" class="abaCenterLink"><a class="abaCenterLink" style="color:#FFFFFF;" href="index.php">Sair</a></div></div><div style="float:right;"><img  src="imagens/fontes/abaInativaEsq.png"></div>
+    
+    <div style="float:right;"><img  src="imagens/fontes/abaInativaDir.png"></div><div style="float:right; height:100%;" class="abaInativaMenu"><div style="width:90px;" class="abaCenterLink"><a class="abaCenterLink" style="color:#FFFFFF;" href="IncialRelatorio.php">Relatorios</a></div></div><div style="float:right;"><img  src="imagens/fontes/abaInativaEsq.png"></div>
+    
+    
+
+
+    
+    <div style="float:right;"><img  src="imagens/fontes/abaInativaDir.png"></div><div style="float:right; height:100%;" class="abaInativaMenu"><div style="width:90px;" class="abaCenterLink"><a class="abaCenterLink" style="color:#FFFFFF;" href="IncialConf.php">Cadastro</a></div></div><div style="float:right;"><img  src="imagens/fontes/abaInativaEsq.png"></div>
+    
+    <div style="float:right;"><img  src="imagens/fontes/abaAtivaDir.png"></div><div style="float:right; height:100%;" class="abaAtivaMenu"><div style="width:90px;" class="abaCenterLink"><a class="abaCenterLink" style="color:#FFFFFF;" href="IncialOs.php">Ordem Servico</a></div></div><div style="float:right;"><img  src="imagens/fontes/abaAtivaEsq.png"></div>
+    
+    <div style="float:right;"><img  src="imagens/fontes/abaInativaDir.png"></div><div style="float:right; height:100%;" class="abaInativaMenu"><div style="width:90px;" class="abaCenterLink"><a class="abaCenterLink" style="color:#FFFFFF;" href="inicial.php">Home</a></div></div><div style="float:right;"><img  src="imagens/fontes/abaInativaEsq.png"></div>
+    
+</div>
+<div align="right" class="areaMenu">
+
+<div style="padding-top:2px;" align="center"><a style="color:#666666;font-family: Trebuchet MS, Verdana, Arial, Helvetica, sans-serif; " href="Criar.php">Criar OS</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a style="color:#666666;font-family: Trebuchet MS, Verdana, Arial, Helvetica, sans-serif;" href="classificar.php">Classificar  OS</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a style="color:#666666;font-family: Trebuchet MS, Verdana, Arial, Helvetica, sans-serif;" href="AprazarOs.php">&nbsp;Aprazar Os</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a style="color:#666666;font-family: Trebuchet MS, Verdana, Arial, Helvetica, sans-serif;" href="GerarFechar.php">Gerar/Fechar  OS</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a style="color:#666666;font-family: Trebuchet MS, Verdana, Arial, Helvetica, sans-serif;" href="FechamentoOs.php">&nbsp;Fechar  OS</a></div>
+</div>
+</div>
+<br /><br /><br /><br /><br /><br /><br /><br /><br />
+<div class="container_16" style=" margin-bottom:60px;" >
+
+
+ï»¿ <script type="text/javascript" src="jquery/jquery-1.2.6.min.js" ></script>
+<script type="text/javascript">
+
+function exibe(id) {   
+    if(document.getElementById(id).style.display=="none") {   
+        document.getElementById(id).style.display = "inline";   
+    }   
+    else {   
+        document.getElementById(id).style.display = "none";   
+    }   
+}  
+
+carrega_os = function(acao){	
+ var ordem = document.getElementById('ordem').value;	
+ $.post("chamadas_jquery.php", {ordem: ordem,acao: acao}, 
+  function(pegar_dados){  
+	complete:$("#RETORNO").empty().html(pegar_dados);
+  }
+ );
+
+}
+somar_data = function(acao){
+
+		dat = document.getElementById("data_inicial").value;
+		hor = document.getElementById('hora_inicial').value;
+
+		if( dat || hor )
+           acao = 'calculo_tempo_update'; // nï¿½o vai incrementar 5 minutos
+
+		if( !dat )
+		  dat = document.getElementById("data").value;
+		if( !hor )
+		  hor = document.getElementById('hora').value;
+
+		temp = document.getElementById('tempo').value;
+
+		$.post("chamadas_jquery.php", {data: dat,hora: hor,tempo: temp,acao: acao}, 
+		  function(pegar_dados){  
+			complete:$("#RETORNO").empty().html(pegar_dados);
+		  }
+		);
+}
+
+somar_data_update = function(acao){
+
+		dat = document.getElementById("data_inicial").value;
+		hor = document.getElementById('hora_inicial').value;
+		if( !dat )
+		  dat = document.getElementById("data").value;
+		if( !hor )
+		  hor = document.getElementById('hora').value;
+		  
+		temp = document.getElementById('tempo').value;
+
+		$.post("chamadas_jquery.php", {data: dat,hora: hor,tempo: temp,acao: acao},
+		  function(pegar_dados){
+			complete:$("#RETORNO").empty().html(pegar_dados);
+		  }
+		);
+}
+
+function Mascara_Hora(campo){
+var hora01 = '';
+hora01 = hora01 + campo.value;
+if (hora01.length == 2){
+hora01 = hora01 + ':';
+campo.value = hora01;
+}
+if (hora01.length == 5){
+Verifica_Hora(campo);
+}
+}
+
+function Verifica_Hora(campo){
+	hrs = (campo.value.substring(0,2));
+	min = (campo.value.substring(3,5));
+
+	estado = "";
+	if ((hrs < 00 ) || (hrs > 23) || ( min < 00) ||( min > 59)){
+		estado = "errada";
+	}
+
+	if (campo.value == "") {
+		estado = "errada";
+	}
+
+		if (estado == "errada") {
+		alert("Tempo invalido!");
+		campo.focus();
+		campo.value ="";
+	}
+}
+	carrega_combo = function(acao){
+
+
+	if(acao=="equipamento"){
+			codigo = document.getElementById('equipamento').value;	
+			$.post("chamadas_jquery.php", {equipamento: codigo,acao: acao}, 
+			  function(pegar_dados){  	
+				complete:$("#equip").empty().html(pegar_dados);
+			  }
+			);
+	}
+	if(acao=="cdbem"){
+			codigo = document.getElementById('equip2').value;	
+			$.post("chamadas_jquery.php", {equip2: codigo,acao: acao}, 
+			  function(pegar_dados){  	
+				complete:$("#cdbem").empty().html(pegar_dados);
+				
+			  }
+			);
+	}
+	if(acao=="bsbem"){
+			codigo = document.getElementById('codbem').value,
+			codigo1 = document.getElementById('equip2').value;
+			
+			$.post("chamadas_jquery.php", {codbem: codigo,codigo1:codigo1,acao: acao}, 
+			  function(pegar_dados){  	
+				complete:$("#cdbem").empty().html(pegar_dados);
+				
+			  }
+			);
+	}
+}
+	
+
+
+
+</script>
+
+<style type="text/css">
+h2 {
+font-family: Trebuchet MS, Verdana, Arial, Helvetica, sans-serif; font-size: 16px; color:#666666; font-weight:normal; margin: 8px 0 0px; text-decoration:underline;
+}
+#titulo {
+font-family: Trebuchet MS, Verdana, Arial, Helvetica, sans-serif; font-size: 15px; color:#666666; font-weight:normal; margin: 8px 0 0px; 
+}
+</style>
+<div class="grid_16 geral" align="center" >
+    </table>
+
+  <form name="form1" id="form1" method="post" action="">
+  
+  <table width="887" border="0"  cellpadding="0" cellspacing="5">
+      <tr >
+        <td height="25" colspan="4" valign="middle"><div style="font-size:15px;" align="center"></div></td>
+      </tr>
+      <tr >
+        <td height="25" colspan="4" valign="middle"><table width="698" border="0" cellpadding="0" cellspacing="0">
+          <tr>
+            <td width="48"><div align="center"><img src="imagens/seta.png" onclick="exibe('parametro');" alt="Parametros" width="20" height="20" style="cursor:pointer;" /></div></td>
+            <td width="325" valign="middle"><div align="left" id="titulo">Fechamento de Ordem de Servi&ccedil;o </div></td>
+            <td width="325" height="28" valign="bottom">&nbsp;</td>
+          </tr>
+        </table></td>
+      </tr>
+      <tr >
+        <td height="7" colspan="4" valign="middle">
+        <table style=" display:none; margin-left:40px;" id="parametro" width="502" border="0" align="left" cellpadding="0" cellspacing="0">
+          <tr>
+            <th width="79" height="25" scope="row"><div style="font-weight:normal; margin-left:30px;" align="left">Funcionario:</div></th>
+            <td width="291"><select name="BuscaFuncionario2"  onkeydown="TABEnter()" class="conteudoCampo" style="width:280px;" id="BuscaFuncionario2" onchange='submit()'>
+            <option value="" >Todos</option>
+                        <option value="1819" >
+            GABRIEL DA SILVA DIAS            </option>
+                        <option value="1722" >
+            GABRIEL RODRIGUES ALMEIDA            </option>
+                        <option value="1788" selected>
+            GUSTAVO FELICIO RODRIGUES SILVA            </option>
+                        <option value="1801" >
+            JHEYMISON SOUZA BATISTA            </option>
+                        <option value="1446" >
+            MANOEL RIBEIRO DOS SANTOS NETO            </option>
+                        <option value="1820" >
+            MATHEUS ALVES CARVALHO            </option>
+                        <option value="1824" >
+            MAYCON SAMUEL PEREIRA DE FREITAS            </option>
+                        <option value="1823" >
+            MOISES SILVA SANTOS            </option>
+                      </select>
+        </td>
+            <td width="132"><div align="left">
+              <input name="Buscar_Func" type="submit" id="Buscar_Func" class="conteudoCampo" style="width:80px; " value="Consultar" />
+            </div></td>
+          </tr>
+        </table>
+          <tr>
+            <th width="79" height="25" scope="row"><div style="font-weight:normal; margin-left:30px;" align="left">Filtrar:</div></th>
+            <td width="291"><select name="classOs"  onkeydown="TABEnter()" class="conteudoCampo" style="width:280px;" id="classOs" onchange='submit()'>
+            <option value="todos"  >Todos</option>
+            <option value="naoClass"  >Nï¿½o classificados</option>
+            <option value="1"  >Imediata</option>
+            <option value="2"  >30 minutos</option>
+            <option value="4"  >45 minutos</option>
+            <option value="5"  >60 minutos</option>
+            <option value="6"  >120 minutos</option>
+            <option value="3"  >acima de 120</option>
+          </select>
+        </td>
+            <td width="132"><div align="left"></td>
+          </tr>
+<!--
+            <input name="classOs" id="classOs" type="hidden" value="" />
+            onclick='document.getElementById("classOs").value="3", document.getElementById("form1").submit();'
+-->
+        
+          </td>
+    </tr>  
+<tr >
+        <td height="204" colspan="4" valign="top"><div align="center">
+          <p>
+            <select name="ordem" size="1" multiple="MULTIPLE"class="conteudoSelect" id="ordem"  style="height:200px; width:750px; border:double 3px #E2E2E2;" onchange="submit();">
+              1<br>                      <option style=" background:#F3183F;color:#FFFFFF;  " value="559039" >
+                      559039&nbsp;&nbsp;-&nbsp; 09/12/2026 07:22&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;Impressora Do Consultorio 02 Não Está Imprimindo - 1                      </option>
+                      1<br>                      <option style=" background:#F3183F;color:#FFFFFF;  " value="558931" >
+                      558931&nbsp;&nbsp;-&nbsp; 08/12/2026 09:54&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;Etiquetadora Dos Comprimidos Não Está Imprimindo Corretamente - 1                      </option>
+                      1<br>                      <option style=" background:#F3183F;color:#FFFFFF;  " value="558858" >
+                      558858&nbsp;&nbsp;-&nbsp; 07/12/2026 18:02&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;Por Gentileza Verificar O Sistema Do Robo Na Sala De Laudos Nao Esta Gravando - 1                      </option>
+                      1<br>                      <option style=" background:#F3183F;color:#FFFFFF;  " value="558838" >
+                      558838&nbsp;&nbsp;-&nbsp; 07/12/2026 15:51&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;Atualização Do Programa De Digitalização Da Impressora Para Doc Em Pdf - 1                      </option>
+                      1<br>                      <option style=" background:#F3183F;color:#FFFFFF;  " value="556705" >
+                      556705&nbsp;&nbsp;-&nbsp; 18/11/2026 14:53&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;Configuração De Painel. - 1                      </option>
+                      1<br>                      <option style=" background:#F3183F;color:#FFFFFF;  " value="556690" >
+                      556690&nbsp;&nbsp;-&nbsp; 18/11/2026 12:19&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;Configura O Painel. - 1                      </option>
+                                  </select>
+		<table width="660"  border="0" style=" margin-top:5px; margin-bottom:5px;" align="center" cellpadding="0" cellspacing="0">
+            
+            <tr>
+              <td width="110" style="border:#000000 1px solid;" height="25" bgcolor="#F3183F" ><div style="padding-top:5px;" align="center">0 - Imediata</div></td>
+              <td width="110" style="border:#000000 1px solid;" bgcolor="#FF9900"><div style="padding-top:5px;" align="center">1 - 2 horas</div></td>
+              <td width="110" style="border:#000000 1px solid;" bgcolor="#FFCC33"><div style="padding-top:5px;" align="center">2 - 4 horas</div></td>
+              <td width="110" style="border:#000000 1px solid;" bgcolor="#FFFF66"><div style="padding-top:5px;" align="center">4 - 6 horas</div></td>
+              <td width="110" style="border:#000000 1px solid;" bgcolor="#66FF66"><div style="padding-top:5px;" align="center">6 - 8 horas</div></td>
+              <td width="110" style="border:#000000 1px solid;" bgcolor="#009900"><div style="padding-top:5px;" align="center">Acima de 8 horas</div></td>
+            </tr>
+          </table>
+            <input name="gr" type="hidden" id="gr" value="1" />
+          </p>
+        </div></td>
+      </tr>
+    </table>
+    <table width="887" border="0"  cellpadding="0" cellspacing="5">
+      <tr>
+        <td width="98" height="25"  valign="middle"><div align="right"><strong>OS</strong> :</div></td>
+        <td width="292"><div align="left"><span class="loginBoxPassword">
+          <input  name='cd_ordem' type='text' size='45' onkeydown="TABEnter()" class="conteudoCampo" style="width:60px; font-weight:bold;" disabled="disabled"  maxlength='50' value="" id="cd_ordem" />
+        </span>&nbsp;&nbsp; &nbsp;</div></td>
+        <td width="111">
+        <div align="right">
+          <div align="right">Data :&nbsp; </div>
+        </div></td>
+        <td width="361" valign="bottom"><div align="left"><span class="loginBoxPassword">
+          <input onkeypress="Mascara('DATA',this,event);" name='data' type='text' class="conteudoCampo" size='10' onkeydown="TABEnter()" maxlength='12' value="" id="data" />
+        </span>-<span class="loginBoxPassword">
+        <input 	name='hora' type='text' size='3' onkeypress="valida_horas(this)"  onkeydown="TABEnter()" class="conteudoCampo" maxlength='5' value="" id="hora" />
+        </span>
+        </div></td>
+        
+      </tr>
+      <tr>
+        <td height="25" valign="middle"><div align="right">Tipo :</div></td>
+        <td><div align="left">
+          <select name="tipo_os" onchange="carrega_combo('tipo_os');" class="conteudoCampo" style=" width:280px;  border:1px solid #cccccc;"  onkeydown="TABEnter()" id="tipo_os">
+            <option value="0" selected>Selecione</option>
+                        <option value="307">
+            INSTALAÇÃO DE EQUIPAMENTO            </option>
+                        <option value="311">
+            MANUTENÇÃO CORRETIVA(HARDWARE)            </option>
+                        <option value="312">
+            MANUTENÇÃO PREVENTIVA(HARDWARE)            </option>
+                      </select>
+        </div></td>
+        
+        <td><div align="right">Projeto :&nbsp;</div></td>
+        <td valign="bottom">
+          <div align="left">
+            <select name="projeto"  onkeydown="TABEnter()" class="conteudoCampo" style=" width:280px;" id="projeto" disabled="disabled">
+              <option value="" >Selecione</option>
+                            <option value="212552" >
+              Eq - Sistema De Pesquisa De Satisfacao              </option>
+                            <option value="173020" >
+              Fluxo De Caixa              </option>
+                            <option value="183175" >
+              Implantacao Modulo Sac              </option>
+                            <option value="467699" >
+              Implatação Do Pep Na Oncologia              </option>
+                            <option value="177347" >
+              Informatização Ouvidoria              </option>
+                            <option value="238940" >
+              Integracao Tasy / Mv2000              </option>
+                            <option value="513629" >
+              Painel De Acompanhamento De Internação              </option>
+                            <option value="181027" >
+              Painel Imagem              </option>
+                            <option value="148502" >
+              Projeto Transplante De Fígado              </option>
+                            <option value="183305" >
+              Revitalização Da Cadeia De Suprimentos              </option>
+                            <option value="183657" >
+              Sistema De Avaliação De Prestadores De Serviç              </option>
+                            <option value="234557" >
+              Sistema De Requisições Internas              </option>
+                            <option value="239877" >
+              Sistema Reprocessamento Materias Cediten              </option>
+                            <option value="506943" >
+              Teste              </option>
+                          </select>
+          </div></td>
+        
+        
+      </tr>
+      <tr>
+        <td height="25" valign="middle"><div align="right">Motivo :</div></td>
+        <td><div id="motivo" align="left">
+          <select name="motivo"   onkeydown="TABEnter()"  style="width:280px;" class="conteudoCampo" id="motivo2"> 	
+            <option value="" >Selecione</option>
+                        <option value="229" >
+            Manutenção Corretiva            </option>
+                        <option value="230" >
+            Manutenção Preventiva            </option>
+                        <option value="231" >
+            Treinamento            </option>
+                        <option value="232" >
+            Vistoria No Setor            </option>
+                      </select>
+        </div></td>
+        <td><div align="right">Especialidade :</div></td>
+        <td valign="bottom"><div align="left">
+          <select name="especialidade" onchange="carrega_combo('tipo_os');" style="width:280px;" class="conteudoCampo"  onkeydown="TABEnter()" id="especialidade">
+            <option value="0" selected>Selecione</option>
+                        <option value="99" >
+            Academico            </option>
+                        <option value="105" >
+            Analista De Custos            </option>
+                        <option value="91" >
+            Analista De Sistemas            </option>
+                        <option value="110" >
+            Analista De Suporte            </option>
+                        <option value="96" >
+            Analista Em Equipamentos Eletro-Médicos            </option>
+                        <option value="83" >
+            Aux. Bombeiro            </option>
+                        <option value="82" >
+            Aux. Eletricista            </option>
+                        <option value="107" >
+            Aux. Limpeza            </option>
+                        <option value="88" >
+            Aux. Manutenção            </option>
+                        <option value="116" >
+            Aux_ Refrigeração            </option>
+                        <option value="106" >
+            Aux.De Contabilidade            </option>
+                        <option value="117" >
+            Aux.De Escritorio            </option>
+                        <option value="114" >
+            Auxiliar Serviços Gerais            </option>
+                        <option value="72" >
+            Bombeiro            </option>
+                        <option value="77" >
+            Capoteiro            </option>
+                        <option value="73" >
+            Eletricista            </option>
+                        <option value="102" >
+            Estagiario De Informatica            </option>
+                        <option value="108" >
+            Estagiario De Tecnologia Da Informação            </option>
+                        <option value="112" >
+            Estagiário Engenharia Biomedica            </option>
+                        <option value="104" >
+            Estágio Em Eletroeletronica            </option>
+                        <option value="87" >
+            Manutenção De Computadores            </option>
+                        <option value="76" >
+            Mecanico            </option>
+                        <option value="97" >
+            Medico            </option>
+                        <option value="119" >
+            Mestre De Obra            </option>
+                        <option value="113" >
+            Motorista            </option>
+                        <option value="94" >
+            Operador De Computador            </option>
+                        <option value="78" >
+            Pedreiro            </option>
+                        <option value="79" >
+            Pequenos Consertos            </option>
+                        <option value="75" >
+            Pintor De Estrututas Metalicas            </option>
+                        <option value="74" >
+            Pintor De Parede            </option>
+                        <option value="92" >
+            Programador De Computador            </option>
+                        <option value="111" >
+            Programador Júnior            </option>
+                        <option value="118" >
+            Recepcionista            </option>
+                        <option value="98" >
+            Residente            </option>
+                        <option value="80" >
+            Serralheiro            </option>
+                        <option value="89" >
+            Servente De Pedreiro            </option>
+                        <option value="121" >
+            Serviço De Telefonia            </option>
+                        <option value="86" >
+            Serviço De Terceiros            </option>
+                        <option value="103" >
+            Supervisor De Limpeza            </option>
+                        <option value="95" >
+            Técnico Eletro-Médico            </option>
+                        <option value="101" >
+            Tecnico Em Eletroeletronica            </option>
+                        <option value="115" >
+            Tecnico Em Eletromecanica            </option>
+                        <option value="93" selected>
+            Tecnico Em Informatica            </option>
+                        <option value="90" >
+            Tecnico Em Refrigeração            </option>
+                        <option value="109" >
+            Tecnologo Em Sistemas Biomedicos            </option>
+                        <option value="120" >
+            Vigilancia            </option>
+                      </select>
+        </div></td>
+      </tr>
+      
+      <tr>
+        <td height="25" valign="middle"><div align="right">Setor :</div></td>
+        <td><div align="left"><span class="loginBoxPassword">
+          <input  name='setor' type='text' size='45' onkeydown="TABEnter()" style="width:275px;" class="conteudoCampo" disabled="disabled" maxlength='50' value="" id="setor" />
+        </span></div></td>
+       <td><div align="right">Solicitante : </div></td>
+        <td valign="bottom"><div align="left"><span class="loginBoxPassword">
+          <input  name='solicitante' type='text' style="width:275px;" class="conteudoCampo" size='45' onkeydown="TABEnter()"  maxlength='50' value="" id="solicitante" />
+        </span></div></td>
+        
+      </tr>
+      <tr>
+        <td height="25" valign="middle"><div align="right">Descricao :</div></td>
+        <td colspan="3">
+          <!--
+          <div align="left" id="RETORNO" style="	border: 1px solid #ccc; height:60px; width:680px; border-radius: 3px; font-family: inherit; padding: 6px; padding: 0.428571429rem;"></div>
+          -->
+          <textarea name="OBS" id="OBS"  cols="" rows="" disabled></textarea><div id="RETORNO"></div>        </td>
+      </tr>
+      <tr>
+        <td height="30" colspan="4" valign="middle"><table width="756" border="0" cellpadding="0" style="margin-left:10px;" cellspacing="0">
+          <tr>
+            <td width="48" valign="middle"><div align="center"><img src="imagens/seta.png" alt="" width="20" height="20" style="cursor:pointer;" /></div></td>
+            <td height="30" valign="top"><div align="left" id="titulo">Finalizar Ordem de Servi&ccedil;o 
+              <input name="os" type="hidden" id="os" value="" />
+              <input name="ds_setor" type="hidden" id="ds_setor" value="" />
+              <input name="ds_usuario" type="hidden" id="ds_usuario" value="DBAMV" />
+            </div></td>
+          </tr>
+        </table></td>
+      </tr>
+      <tr>
+        <td height="25" valign="middle"><div align="right">Servi&ccedil;o : </div></td>
+        <td><div align="left">
+          <select name="servico"  onkeydown="TABEnter()" class="conteudoCampo" style="width:250px;" id="servico">
+            <option value="" >Selecione</option>
+                        <option value="427">
+            Abuso Do Usuário            </option>
+                        <option value="387">
+            Configuração De Ponto De Rede            </option>
+                        <option value="228">
+            Conserto De Monitor De Informática            </option>
+                        <option value="428">
+            Defeito Reincidente            </option>
+                        <option value="426">
+            Erro Operacional            </option>
+                        <option value="432">
+            Treinamento Do Usuário            </option>
+                        <option value="431">
+            Treinamento Técnico            </option>
+                        <option value="425">
+            Uso Normal            </option>
+                      </select>
+        </div></td>
+        <td><div align="right">Funcionario :</div></td>
+        <td valign="bottom"><div align="left">
+          <select name="funcionario"  onkeydown="TABEnter()" class="conteudoCampo" style="width:280px; " id="funcionario">
+            <option value="" >Selecione</option>
+                        <option value="1819" >
+            GABRIEL DA SILVA DIAS            </option>
+                        <option value="1722" >
+            GABRIEL RODRIGUES ALMEIDA            </option>
+                        <option value="1788" selected>
+            GUSTAVO FELICIO RODRIGUES SILVA            </option>
+                        <option value="1801" >
+            JHEYMISON SOUZA BATISTA            </option>
+                        <option value="1446" >
+            MANOEL RIBEIRO DOS SANTOS NETO            </option>
+                        <option value="1820" >
+            MATHEUS ALVES CARVALHO            </option>
+                        <option value="1824" >
+            MAYCON SAMUEL PEREIRA DE FREITAS            </option>
+                        <option value="1823" >
+            MOISES SILVA SANTOS            </option>
+                      </select>
+        </div></td>
+      </tr>
+      <tr>
+        <td height="25" valign="middle"><div align="right">Tempo :</div></td>
+        <td colspan="3"><div align="left"><span style="">
+          <input onkeyup="Mascara_Hora(this);" onblur="somar_data('calculo_tempo');" name='tempo' class="conteudoCampo" type='text' size='5' onkeydown="TABEnter()" maxlength='5'
+          value="" id="tempo" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Data ( Inicial ):&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span style="margin-left:10px;"><span class="loginBoxPassword">
+  <input onkeypress="Mascara('DATA',this,event);" onblur="somar_data('calculo_tempo_update');" name='data_inicial' class="conteudoCampo" type='text' size='10' onkeydown="TABEnter()" maxlength='12' value="" id="data_inicial" />
+  </span>-<span class="loginBoxPassword">
+  <input name='hora_inicial' onkeyup="Mascara_Hora(this);" onblur="somar_data('calculo_tempo_update');" type='text' size='4' onkeypress="valida_horas(this)" class="conteudoCampo" onkeydown="TABEnter()" maxlength='5' value="" id="hora_inicial" />
+  </span></span><span style="margin-left:13px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Data ( Final ):&nbsp;</span><span style="margin-left:2px;"><span class="loginBoxPassword">
+  <input onkeypress="Mascara('DATA',this,event);" name='data_final' type='text' size='11' class="conteudoCampo" onkeydown="TABEnter()" maxlength='12' value="" id="data_final" />
+  </span>-<span class="loginBoxPassword">
+  <input  name='hora_final' onkeyup="Mascara_Hora(this);" type='text' size='4' onkeypress="valida_horas(this)" class="conteudoCampo" onkeydown="TABEnter()" maxlength='5' value="" id="hora_final" />
+</span></span></div></td>
+      </tr>
+      <tr>
+        <td height="25" valign="middle"><div align="right">Finaliza OS ?</div></td>
+        <td colspan="3" valign="middle"><div align="left">
+          <select name="finaliza"  onkeydown="TABEnter()" style="width:96px; " class="conteudoCampo" id="finaliza">
+            <option value="S" >Sim</option>
+            <option value="N" >N&atilde;o</option>
+          </select>
+          &nbsp;&nbsp;&nbsp;Reincidencia
+      :
+          <label>
+          <input name="reincidencia" onkeydown="TABEnter()" class="conteudoCampo" type="checkbox"  id="reincidencia" value="S" />
+          </label>
+        &nbsp;&nbsp;Treinamento
+      :
+        <label>
+        <input name="treinamento" onkeydown="TABEnter()" class="conteudoCampo" type="checkbox"  id="treinamento" value="S" />
+        
+       
+        </span></label>
+		<label> &nbsp;&nbsp; Equipamento ?</label>
+         
+        <select name="equipamento"  onchange="carrega_combo('equipamento');" style="width:96px; " class="conteudoCampo" id="equipamento" required>
+        	<option value="" >Selecione</option>
+            <option value="S" >Sim</option>
+            <option value="N">N&atilde;o</option>
+          </select>    
+          <label id="equip"></label>
+					&nbsp;&nbsp;&nbsp;&nbsp;
+          <label>
+          <input name="etiqueta" onkeydown="TABEnter()" class="conteudoCampo" type="checkbox"  id="etiqueta" value="S" />
+          </label>
+        &nbsp;&nbsp;Imprimir Etiqueta
+					
+      <tr>
+      <td height="30" valign="middle"><div align="right"></div></td>
+        <td colspan="3" valign="bottom"><div id="cdbem"></div>
+       </td>
+        
+      </tr>
+      
+      
+      
+        <td height="30" valign="middle"><div align="right">Descri&ccedil;&atilde;o :</div></td>
+        <td colspan="3" valign="bottom"><div align="left">
+          <textarea name="descricao_fechamento" style="margin: 0px; width: 700px; height: 70px;" id="descricao_fechamento"  
+       cols="" rows=""></textarea>
+        </div></td>
+        <td height="25" valign="middle">&nbsp;</td>
+      </tr>
+   
+     
+      <tr>
+        <td height="115" colspan="4" valign="middle"><div align="center"><br/>
+          <input name="Gravar" type="submit" id="Gravar" style="width:110px;" value="Gravar" />
+        </div></td>
+      </tr>
+    </table>
+</form>
+<p>
+  <!-- #page -->
+  
+  
+</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+
+</div>
+<style type="text/css">
+.tste {
+	position:fixed; 
+	bottom:0; 
+	right:0;
+	width:100%;
+
+	}
+</style>
+
+<div class="abaCenterLink tste" style="background:url(imagens/bb.png) repeat-x; height:28px; text-align:center;">&copy; Santa Casa de Montes Claros - Setor Tecnologia da informa&ccedil;&atilde;o</div>
+</body>
+</html>

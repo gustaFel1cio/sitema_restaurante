@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - Sistema Restaurante</title>
+
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="login">
+
+        <h1>Sistema Restaurante</h1>
+
+        <!-- LOGIN -->
+        <form id="formLogin">
+
+            <input
+                type="text"
+                id="usuario"
+                placeholder="Usuário ou e-mail"
+                autocomplete="username"
+                required
+            >
+
+            <input
+                type="password"
+                id="senha"
+                placeholder="Senha"
+                autocomplete="current-password"
+                required
+            >
+
+            <button type="submit" id="btnEntrar">
+                Entrar
+            </button>
+
+        </form>
+
+        <!-- ACESSO AO CADASTRO -->
+        <div id="areaCadastro">
+
+            <p>Ainda não possui uma conta?</p>
+
+            <button type="button" id="btnMostrarCadastro">
+                Criar conta
+            </button>
+
+        </div>
+
+        <!-- FORMULÁRIO DE CADASTRO -->
+        <form id="formCadastro" hidden>
+
+            <h2>Criar estabelecimento</h2>
+
+            <input
+                type="text"
+                id="nomeProprietario"
+                placeholder="Nome do proprietário"
+                required
+            >
+
+            <input
+                type="text"
+                id="nomeEstabelecimento"
+                placeholder="Nome do restaurante"
+                required
+            >
+
+            <input
+                type="email"
+                id="emailCadastro"
+                placeholder="E-mail"
+                autocomplete="email"
+                required
+            >
+
+            <input
+                type="text"
+                id="usuarioCadastro"
+                placeholder="Nome de usuário"
+                autocomplete="username"
+                required
+            >
+
+            <input
+                type="password"
+                id="senhaCadastro"
+                placeholder="Senha"
+                autocomplete="new-password"
+                minlength="8"
+                required
+            >
+
+            <input
+                type="password"
+                id="confirmarSenha"
+                placeholder="Confirmar senha"
+                autocomplete="new-password"
+                minlength="8"
+                required
+            >
+
+            <button type="submit" id="btnCadastrar">
+                Cadastrar restaurante
+            </button>
+
+            <button type="button" id="btnVoltarLogin">
+                Voltar ao login
+            </button>
+
+        </form>
+
+        <p id="mensagem" role="status" aria-live="polite"></p>
+
+    </div>
+
+    <script src="scripts/login.js"></script>
+
+</body>
+</html>

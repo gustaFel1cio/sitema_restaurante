@@ -1,0 +1,1025 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inteligência do Restaurante</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- CSS próprio -->
+    <link rel="stylesheet" href="relatorio.css">
+</head>
+
+<body>
+
+    <!-- MARCA D'ÁGUA -->
+    <div class="watermark">
+        <img src="img/logo.png" alt="">
+    </div>
+
+    <div class="conteudo">
+
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg top-menu">
+            <div class="container-fluid">
+
+                <a class="navbar-brand" href="index.html">
+                    Sistema Restaurante
+                </a>
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuNavbar"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuNavbar">
+
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Principal</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="produtos.html">Produtos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="financeiro.html">Financeiro</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="pedidos.html">Pedidos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="relatorio.html">Relatórios</a>
+                        </li>
+
+                    </ul>
+
+                    <div class="d-flex align-items-center gap-3">
+
+                        <a href="#notificacoes" class="notificacao-navbar">
+                            <i class="bi bi-bell"></i>
+                        </a>
+
+                        <span class="usuario-navbar">
+                            <i class="bi bi-person-circle"></i>
+                            Admin
+                        </span>
+
+                        <a href="login.html" class="btn btn-sair">Sair</a>
+
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container-fluid px-4 py-4">
+
+        <!-- CABEÇALHO -->
+        <section class="cabecalho-pagina">
+
+            <div>
+                <span class="subtitulo-pagina">
+                    CENTRAL DE GESTÃO
+                </span>
+
+                <h1>Inteligência do Restaurante</h1>
+
+                <p>
+                    Transforme os dados do seu restaurante em decisões melhores.
+                </p>
+            </div>
+
+            <div class="data-atual">
+                <i class="bi bi-calendar3"></i>
+                <span id="dataAtual">Painel de gestão</span>
+            </div>
+
+        </section>
+
+
+        <!-- DESTAQUE INTELIGENTE -->
+        <section class="destaque-inteligencia">
+
+            <div class="destaque-conteudo">
+
+                <div class="icone-inteligencia">
+                    <i class="bi bi-stars"></i>
+                </div>
+
+                <div>
+                    <span class="destaque-etiqueta">
+                        INTELIGÊNCIA DO RESTAURANTE
+                    </span>
+
+                    <h2>Seus dados podem contar muito mais.</h2>
+
+                    <p>
+                        Analise resultados, identifique oportunidades e
+                        acompanhe a evolução do seu negócio em um só lugar.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="destaque-status">
+                <span class="status-indicador"></span>
+                Estrutura inicial
+            </div>
+
+        </section>
+
+
+        <!-- INDICADORES -->
+      
+<section class="secao">
+
+    <div class="titulo-secao">
+        <div>
+            <h2>Visão geral</h2>
+            <p>Indicadores que serão utilizados nas análises.</p>
+        </div>
+    </div>
+
+    <div class="row g-3">
+
+        <!-- FATURAMENTO -->
+        <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card-indicador">
+
+                <div class="indicador-topo">
+                    <span>Faturamento</span>
+                    <div class="indicador-icone azul">
+                        <i class="bi bi-currency-dollar"></i>
+                    </div>
+                </div>
+
+                <h3 id="indicadorFaturamento">Carregando...</h3>
+
+                <span class="indicador-descricao" id="descricaoFaturamento">
+                    Consultando dados...
+                </span>
+
+            </div>
+        </div>
+
+        <!-- PEDIDOS -->
+        <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card-indicador">
+
+                <div class="indicador-topo">
+                    <span>Pedidos</span>
+                    <div class="indicador-icone roxo">
+                        <i class="bi bi-receipt"></i>
+                    </div>
+                </div>
+
+                <h3 id="indicadorPedidos">Carregando...</h3>
+
+                <span class="indicador-descricao" id="descricaoPedidos">
+                    Consultando dados...
+                </span>
+
+            </div>
+        </div>
+
+        <!-- TICKET MÉDIO -->
+        <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card-indicador">
+
+                <div class="indicador-topo">
+                    <span>Ticket médio</span>
+                    <div class="indicador-icone verde">
+                        <i class="bi bi-graph-up-arrow"></i>
+                    </div>
+                </div>
+
+                <h3 id="indicadorTicketMedio">Carregando...</h3>
+
+                <span class="indicador-descricao" id="descricaoTicketMedio">
+                    Consultando dados...
+                </span>
+
+            </div>
+        </div>
+
+        <!-- DESPESAS -->
+        <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card-indicador">
+
+                <div class="indicador-topo">
+                    <span>Despesas</span>
+                    <div class="indicador-icone laranja">
+                        <i class="bi bi-wallet2"></i>
+                    </div>
+                </div>
+
+                <h3 id="indicadorDespesas">Carregando...</h3>
+
+                <span class="indicador-descricao" id="descricaoDespesas">
+                    Consultando dados...
+                </span>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+     
+
+<!-- RELATÓRIOS -->
+<section class="secao" id="relatorios">
+
+    <div class="titulo-secao">
+        <div>
+            <h2>Relatórios inteligentes</h2>
+            <p>Gere análises com base nos dados reais do restaurante.</p>
+        </div>
+
+        <span class="etiqueta-novo">
+            <i class="bi bi-stars"></i>
+            Inteligência do restaurante
+        </span>
+    </div>
+
+    <!-- SELEÇÃO DE DATA -->
+    <div class="painel mb-3">
+
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
+
+            <div>
+                <h3 class="mb-1">Data de referência</h3>
+                <p class="mb-0">
+                    Escolha uma data para gerar o relatório correspondente.
+                </p>
+            </div>
+
+            <div class="d-flex align-items-center gap-2">
+
+                <input
+                    type="date"
+                    class="form-control"
+                    id="dataReferenciaRelatorio"
+                >
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CARDS DOS RELATÓRIOS -->
+    <div class="row g-3">
+
+        <!-- DIÁRIO -->
+        <div class="col-12 col-lg-4">
+
+            <div class="card-relatorio h-100">
+
+                <div class="relatorio-icone azul">
+                    <i class="bi bi-sun"></i>
+                </div>
+
+                <h3>Relatório diário</h3>
+
+                <p>
+                    Acompanhe o movimento do dia, vendas,
+                    pedidos e desempenho financeiro.
+                </p>
+
+                <button
+                    type="button"
+                    class="link-relatorio btn-relatorio"
+                    data-tipo-relatorio="diario"
+                >
+                    Gerar relatório
+                    <i class="bi bi-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- SEMANAL -->
+        <div class="col-12 col-lg-4">
+
+            <div class="card-relatorio h-100">
+
+                <div class="relatorio-icone roxo">
+                    <i class="bi bi-calendar-week"></i>
+                </div>
+
+                <h3>Relatório semanal</h3>
+
+                <p>
+                    Compare resultados, identifique tendências
+                    e acompanhe a evolução da semana.
+                </p>
+
+                <button
+                    type="button"
+                    class="link-relatorio btn-relatorio"
+                    data-tipo-relatorio="semanal"
+                >
+                    Gerar relatório
+                    <i class="bi bi-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- MENSAL -->
+        <div class="col-12 col-lg-4">
+
+            <div class="card-relatorio h-100">
+
+                <div class="relatorio-icone verde">
+                    <i class="bi bi-calendar-month"></i>
+                </div>
+
+                <h3>Relatório mensal</h3>
+
+                <p>
+                    Tenha uma visão ampla da operação,
+                    receitas, despesas e resultados.
+                </p>
+
+                <button
+                    type="button"
+                    class="link-relatorio btn-relatorio"
+                    data-tipo-relatorio="mensal"
+                >
+                    Gerar relatório
+                    <i class="bi bi-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- RESULTADO DO RELATÓRIO -->
+<section class="secao" id="areaResultadoRelatorio" hidden>
+
+    <div class="painel">
+
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 mb-4">
+
+            <div>
+                <h2 id="tituloRelatorioGerado">
+                    Relatório
+                </h2>
+
+                <p id="periodoRelatorioGerado" class="mb-0">
+                    Período analisado
+                </p>
+            </div>
+
+            <div class="d-flex gap-2 flex-wrap">
+
+                <button
+                    type="button"
+                    class="btn btn-outline-secondary"
+                    id="fecharRelatorio"
+                >
+                    <i class="bi bi-x-lg"></i>
+                    Fechar
+                </button>
+
+                <button
+                    type="button"
+                    class="btn btn-primary"
+                    id="salvarRelatorio"
+                    disabled
+                >
+                    <i class="bi bi-save"></i>
+                    Salvar relatório
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- INDICADORES -->
+        <div class="row g-3 mb-4" id="indicadoresRelatorio">
+
+            <div class="col-12 col-sm-6 col-xl-4">
+                <div class="card-indicador">
+                    <div class="indicador-topo">
+                        <span>Faturamento</span>
+                        <i class="bi bi-currency-dollar"></i>
+                    </div>
+                    <h3 id="relatorioFaturamento">R$ 0,00</h3>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-xl-4">
+                <div class="card-indicador">
+                    <div class="indicador-topo">
+                        <span>Outras receitas</span>
+                        <i class="bi bi-wallet2"></i>
+                    </div>
+                    <h3 id="relatorioOutrasReceitas">R$ 0,00</h3>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-xl-4">
+                <div class="card-indicador">
+                    <div class="indicador-topo">
+                        <span>Despesas</span>
+                        <i class="bi bi-receipt"></i>
+                    </div>
+                    <h3 id="relatorioDespesas">R$ 0,00</h3>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-xl-4">
+                <div class="card-indicador">
+                    <div class="indicador-topo">
+                        <span>Resultado financeiro</span>
+                        <i class="bi bi-graph-up"></i>
+                    </div>
+                    <h3 id="relatorioResultado">R$ 0,00</h3>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-xl-4">
+                <div class="card-indicador">
+                    <div class="indicador-topo">
+                        <span>Pedidos</span>
+                        <i class="bi bi-bag"></i>
+                    </div>
+                    <h3 id="relatorioPedidos">0</h3>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-xl-4">
+                <div class="card-indicador">
+                    <div class="indicador-topo">
+                        <span>Ticket médio</span>
+                        <i class="bi bi-calculator"></i>
+                    </div>
+                    <h3 id="relatorioTicketMedio">R$ 0,00</h3>
+                </div>
+            </div>
+
+        </div>
+
+
+<!-- GRÁFICOS INTELIGENTES -->
+<div id="graficosRelatorio" class="mb-4">
+
+    <div class="mb-3">
+        <h3>Análise visual do desempenho</h3>
+        <p>Visualize a evolução dos principais indicadores do restaurante.</p>
+    </div>
+
+    <div class="row g-3">
+
+        <!-- FATURAMENTO X DESPESAS -->
+        <div class="col-12 col-xl-6">
+            <div class="painel-grafico">
+                <h4>Faturamento x despesas</h4>
+                <div class="area-grafico">
+                    <canvas id="graficoFinanceiro"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- RESULTADO FINANCEIRO -->
+        <div class="col-12 col-xl-6">
+            <div class="painel-grafico">
+                <h4>Resultado financeiro</h4>
+                <div class="area-grafico">
+                    <canvas id="graficoResultado"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- QUANTIDADE DE PEDIDOS -->
+        <div class="col-12 col-xl-6">
+            <div class="painel-grafico">
+                <h4>Quantidade de pedidos</h4>
+                <div class="area-grafico">
+                    <canvas id="graficoPedidos"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- TICKET MÉDIO -->
+        <div class="col-12 col-xl-6">
+            <div class="painel-grafico">
+                <h4>Evolução do ticket médio</h4>
+                <div class="area-grafico">
+                    <canvas id="graficoTicketMedio"></canvas>
+                </div>
+            </div>
+        </div>
+
+                    </div>
+            </div>
+
+
+        <!-- DETALHAMENTO -->
+        <div id="detalhamentoRelatorio" class="mb-4" hidden>
+
+            <h3 class="mb-3">Detalhamento do período</h3>
+
+            <div class="table-responsive">
+                <table class="table align-middle">
+
+                    <thead>
+                        <tr>
+                            <th>Período</th>
+                            <th>Faturamento</th>
+                            <th>Despesas</th>
+                            <th>Resultado</th>
+                            <th>Pedidos</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabelaDetalhamentoRelatorio">
+                    </tbody>
+
+                </table>
+            </div>
+
+        </div>
+
+        <!-- OBSERVAÇÕES -->
+        <div class="mb-3">
+
+            <h3 class="mb-2">Observações e análise</h3>
+
+            <p>
+                Adicione comentários e informações relevantes
+                sobre o período analisado.
+            </p>
+
+            <textarea
+                class="form-control"
+                id="observacoesRelatorio"
+                rows="5"
+                placeholder="Escreva suas observações sobre o desempenho do restaurante..."
+            ></textarea>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- RESULTADO DO RELATÓRIO -->
+<section class="secao" id="areaResultadoRelatorio" hidden>
+
+    <div class="painel">
+
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 mb-4">
+
+            <div>
+                <h2 id="tituloRelatorioGerado">
+                    Relatório
+                </h2>
+
+                <p id="periodoRelatorioGerado" class="mb-0">
+                    Período analisado
+                </p>
+            </div>
+
+            <div class="d-flex gap-2 flex-wrap">
+
+                <button
+                    type="button"
+                    class="btn btn-outline-secondary"
+                    id="fecharRelatorio"
+                >
+                    <i class="bi bi-x-lg"></i>
+                    Fechar
+                </button>
+
+                <button
+                    type="button"
+                    class="btn btn-primary"
+                    id="salvarRelatorio"
+                    disabled
+                >
+                    <i class="bi bi-save"></i>
+                    Salvar relatório
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- INDICADORES -->
+        <div class="row g-3 mb-4" id="indicadoresRelatorio">
+
+            <div class="col-12 col-sm-6 col-xl-4">
+                <div class="card-indicador">
+                    <div class="indicador-topo">
+                        <span>Faturamento</span>
+                        <i class="bi bi-currency-dollar"></i>
+                    </div>
+                    <h3 id="relatorioFaturamento">R$ 0,00</h3>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-xl-4">
+                <div class="card-indicador">
+                    <div class="indicador-topo">
+                        <span>Outras receitas</span>
+                        <i class="bi bi-wallet2"></i>
+                    </div>
+                    <h3 id="relatorioOutrasReceitas">R$ 0,00</h3>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-xl-4">
+                <div class="card-indicador">
+                    <div class="indicador-topo">
+                        <span>Despesas</span>
+                        <i class="bi bi-receipt"></i>
+                    </div>
+                    <h3 id="relatorioDespesas">R$ 0,00</h3>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-xl-4">
+                <div class="card-indicador">
+                    <div class="indicador-topo">
+                        <span>Resultado financeiro</span>
+                        <i class="bi bi-graph-up"></i>
+                    </div>
+                    <h3 id="relatorioResultado">R$ 0,00</h3>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-xl-4">
+                <div class="card-indicador">
+                    <div class="indicador-topo">
+                        <span>Pedidos</span>
+                        <i class="bi bi-bag"></i>
+                    </div>
+                    <h3 id="relatorioPedidos">0</h3>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-xl-4">
+                <div class="card-indicador">
+                    <div class="indicador-topo">
+                        <span>Ticket médio</span>
+                        <i class="bi bi-calculator"></i>
+                    </div>
+                    <h3 id="relatorioTicketMedio">R$ 0,00</h3>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- DETALHAMENTO -->
+        <div id="detalhamentoRelatorio" class="mb-4" hidden>
+
+            <h3 class="mb-3">Detalhamento do período</h3>
+
+            <div class="table-responsive">
+                <table class="table align-middle">
+
+                    <thead>
+                        <tr>
+                            <th>Período</th>
+                            <th>Faturamento</th>
+                            <th>Despesas</th>
+                            <th>Resultado</th>
+                            <th>Pedidos</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabelaDetalhamentoRelatorio">
+                    </tbody>
+
+                </table>
+            </div>
+
+        </div>
+
+        <!-- OBSERVAÇÕES -->
+        <div class="mb-3">
+
+            <h3 class="mb-2">Observações e análise</h3>
+
+            <p>
+                Adicione comentários e informações relevantes
+                sobre o período analisado.
+            </p>
+
+            <textarea
+                class="form-control"
+                id="observacoesRelatorio"
+                rows="5"
+                placeholder="Escreva suas observações sobre o desempenho do restaurante..."
+            ></textarea>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+        <!-- ANÁLISES E NOTIFICAÇÕES -->
+     
+<!-- ANÁLISES E NOTIFICAÇÕES -->
+<section class="secao">
+
+    <div class="row g-3 align-items-stretch">
+
+        <!-- OPORTUNIDADES E RECOMENDAÇÕES -->
+        <div class="col-12 col-xl-7">
+
+            <div class="painel">
+
+                <div class="painel-cabecalho">
+
+                    <div>
+                        <h2>
+                            <i class="bi bi-lightbulb"></i>
+                            Oportunidades e recomendações
+                        </h2>
+
+                        <p>
+                            Sugestões baseadas nos indicadores do negócio.
+                        </p>
+                    </div>
+
+                    <span class="etiqueta-novo">Em breve</span>
+
+                </div>
+
+                <div id="listaOportunidades">
+
+                    <div class="estado-vazio">
+                        <div class="estado-icone">
+                            <i class="bi bi-stars"></i>
+                        </div>
+
+                        <h3>Carregando análises...</h3>
+
+                        <p>
+                            O sistema está avaliando os indicadores do restaurante.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- NOTIFICAÇÕES -->
+        <div class="col-12 col-xl-5" id="notificacoes">
+
+            <div class="painel">
+
+                <div class="painel-cabecalho">
+
+                    <div>
+                        <h2>
+                            <i class="bi bi-bell"></i>
+                            Notificações
+                        </h2>
+
+                        <p>
+                            Alertas importantes para sua gestão.
+                        </p>
+                    </div>
+
+                    <span
+                        class="contador-notificacoes"
+                        id="contadorNotificacoes"
+                    >0</span>
+
+                </div>
+
+                <div id="listaNotificacoes">
+
+                    <div class="estado-vazio estado-vazio-menor">
+
+                        <div class="estado-icone">
+                            <i class="bi bi-bell"></i>
+                        </div>
+
+                        <h3>Carregando notificações...</h3>
+
+                        <p>
+                            Consultando alertas do restaurante.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+        <!-- HISTÓRICO -->
+        <section class="secao" id="historico">
+
+            <div class="painel">
+
+                <div class="painel-cabecalho">
+
+                    <div>
+                        <h2>
+                            <i class="bi bi-clock-history"></i>
+                            Histórico de relatórios
+                        </h2>
+
+                        <p>
+                            Consulte os relatórios gerados anteriormente.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="tabela-vazia">
+
+                    <i class="bi bi-file-earmark-bar-graph"></i>
+
+                    <h3>Nenhum relatório gerado</h3>
+
+                    <p>
+                        Os relatórios criados serão organizados
+                        e armazenados nesta área.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+<section class="secao" id="secaoComparativo">
+
+    <div class="titulo-secao">
+        <div>
+            <h2>Comparativo de desempenho</h2>
+            <p id="periodoComparativo">
+                Comparando o mês atual com o mês anterior.
+            </p>
+        </div>
+    </div>
+
+    <div class="row g-3">
+
+        <div class="col-12 col-md-6 col-xl-4">
+            <div class="card-indicador">
+                <div class="indicador-topo">
+                    <span>Faturamento</span>
+                </div>
+                <h3 id="comparativoFaturamento">Carregando...</h3>
+                <span class="indicador-descricao" id="variacaoFaturamento">
+                    Consultando comparação...
+                </span>
+                <p id="valorAnteriorFaturamento"></p>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-xl-4">
+            <div class="card-indicador">
+                <div class="indicador-topo">
+                    <span>Despesas</span>
+                </div>
+                <h3 id="comparativoDespesas">Carregando...</h3>
+                <span class="indicador-descricao" id="variacaoDespesas">
+                    Consultando comparação...
+                </span>
+                <p id="valorAnteriorDespesas"></p>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-xl-4">
+            <div class="card-indicador">
+                <div class="indicador-topo">
+                    <span>Resultado financeiro</span>
+                </div>
+                <h3 id="comparativoResultado">Carregando...</h3>
+                <span class="indicador-descricao" id="variacaoResultado">
+                    Consultando comparação...
+                </span>
+                <p id="valorAnteriorResultado"></p>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-xl-6">
+            <div class="card-indicador">
+                <div class="indicador-topo">
+                    <span>Quantidade de pedidos</span>
+                </div>
+                <h3 id="comparativoPedidos">Carregando...</h3>
+                <span class="indicador-descricao" id="variacaoPedidos">
+                    Consultando comparação...
+                </span>
+                <p id="valorAnteriorPedidos"></p>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-xl-6">
+            <div class="card-indicador">
+                <div class="indicador-topo">
+                    <span>Ticket médio</span>
+                </div>
+                <h3 id="comparativoTicketMedio">Carregando...</h3>
+                <span class="indicador-descricao" id="variacaoTicketMedio">
+                    Consultando comparação...
+                </span>
+                <p id="valorAnteriorTicketMedio"></p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+        <!-- RODAPÉ -->
+        <footer class="rodape">
+
+            <span>
+                Sistema Restaurante
+            </span>
+
+            <span>
+                Inteligência e gestão
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <!-- Bootstrap JS -->
+     
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+
+    <!-- Autenticação -->
+    <script>
+        const funcionario = localStorage.getItem("funcionario");
+
+        if (!funcionario) {
+            window.location.href = "login.html";
+        }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="js/relatorios.js"></script>
+    
+
+</body>
+</html>

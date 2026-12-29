@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Produtos - Sistema Restaurante</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+    <!-- CSS da página -->
+    <link rel="stylesheet" href="produtos.css">
+   
+
+</head>
+
+<body>
+
+
+<!-- =====================================================
+     NAVD' BAR
+===================================================== -->
+
+<nav class="navbar navbar-expand-lg top-menu">
+
+    <div class="container-fluid">
+
+
+        <!-- LOGO -->
+
+        <a
+            class="navbar-brand fw-bold"
+            href="index.html"
+        >
+
+            Sistema Restaurante
+
+        </a>
+
+
+        <!-- BOTÃO MOBILE -->
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+        >
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <!-- MENU -->
+
+        <div
+            class="collapse navbar-collapse"
+            id="menu"
+        >
+
+
+            <!-- MENU PRINCIPAL -->
+
+            <ul class="navbar-nav">
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="index.html"
+                    >
+
+                        Principal
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                     class="nav-link active"
+                        href="produtos.html"
+                    >
+
+                        Produtos
+
+                    </a>
+
+                </li>
+
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="financeiro.html"
+                    >
+
+                        Financeiro
+
+                    </a>
+ 
+                </li>
+
+                
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link "
+                        href="pedidos.html"
+                    >
+
+                        Pedidos
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="relatorio.html"
+                    >
+
+                        Relatórios
+
+                    </a>
+
+                </li>
+
+
+
+
+            </ul>
+
+
+            <!-- MENU DIREITO -->
+
+            <ul class="navbar-nav ms-auto align-items-center">
+
+
+
+
+                <!-- USUÁRIO -->
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="#"
+                    >
+
+                        <i class="bi bi-person-circle"></i>
+
+                        Admin
+
+                    </a>
+
+                </li>
+
+
+                <!-- SAIR -->
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link text-danger"
+                        href="login.html"
+                    >
+
+                        <i class="bi bi-box-arrow-right"></i>
+
+                        Sair
+
+                    </a>
+
+                </li>
+
+
+            </ul>
+
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+<!-- =====================================================
+     CONTEÚDO
+===================================================== -->
+
+<main class="container-fluid">
+
+
+    <div class="titulo-produtos">
+
+        <h1>
+
+            Produtos
+
+        </h1>
+
+        <p>
+
+            Produtos cadastrados no sistema
+
+        </p>
+
+    </div>
+
+
+    <!-- =================================================
+         PRODUTOS DO BANCO
+    ================================================== -->
+
+    <div
+        id="listaProdutos"
+        class="produtos-grid"
+    >
+
+        <!--
+            Os produtos serão inseridos
+            automaticamente pelo produtos.js
+        -->
+
+    </div>
+
+    <!-- =========================================================
+     MODAL DETALHES DO PRODUTO
+========================================================= -->
+
+<div class="modal fade" id="modalProduto" tabindex="-1" aria-hidden="true">
+
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <!-- Cabeçalho -->
+
+            <div class="modal-header bg-dark text-white">
+
+                <h5 class="modal-title">
+                    <i class="bi bi-info-circle"></i>
+                    Detalhes do Produto
+                </h5>
+
+                <button
+                    type="button"
+                    class="btn-close btn-close-white"
+                    data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+
+            <!-- Corpo -->
+
+            <div class="modal-body">
+
+                <div class="row g-4">
+
+                    <!-- IMAGEM -->
+
+                    <div class="col-md-6">
+
+                        <div class="produto-imagem-modal">
+
+                            <img
+                                id="produtoImagemModal"
+                                src=""
+                                alt="Produto">
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- INFORMAÇÕES -->
+
+                    <div class="col-md-6">
+
+                        <h2 id="produtoNomeModal">
+                            Produto
+                        </h2>
+
+
+                        <p
+                            id="produtoDescricaoModal"
+                            class="text-muted">
+                        </p>
+
+
+                        <h3
+                            id="produtoPrecoModal"
+                            class="text-success fw-bold">
+                            R$ 0,00
+                        </h3>
+
+
+                        <hr>
+
+
+                        <button
+                            type="button"
+                            id="btnAdicionarModal"
+                            class="btn btn-success w-100">
+
+                            <i class="bi bi-cart-plus"></i>
+
+                            Adicionar ao Pedido
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Rodapé -->
+
+            <div class="modal-footer">
+
+                <button
+                    type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal">
+
+                    Fechar
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</main>
+
+
+
+<!-- =====================================================
+     BOOTSTRAP
+===================================================== -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+></script>
+
+
+<!-- =====================================================
+     JAVASCRIPT DOS PRODUTOS
+===================================================== -->
+
+<script src="scripts/produtos.js"></script>
+
+
+</body>
+
+</html>

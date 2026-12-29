@@ -1,0 +1,209 @@
+
+.finance-section {
+    padding: 25px 0;
+}
+
+.mov-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.mov-header h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.mov-header p {
+    color: #777;
+    margin: 0;
+}
+
+.btn-mov-novo {
+    background: #940000;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 18px;
+    font-weight: 600;
+}
+
+.btn-mov-novo:hover {
+    background: #720000;
+}
+
+.mov-indicadores {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 25px;
+}
+
+.mov-card {
+    background: white;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.05);
+}
+
+.mov-card span {
+    color: #777;
+    font-size: 14px;
+}
+
+.mov-card h3 {
+    margin-top: 12px;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.mov-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.mov-filtros input,
+.mov-filtros select {
+    flex: 1;
+    min-width: 150px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+.mov-filtros button {
+    background: #940000;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 9px 16px;
+}
+
+.mov-filtros .btn-mov-limpar {
+    background: #777;
+}
+
+.mov-tabela-container {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    overflow-x: auto;
+    box-shadow: 0 3px 12px rgba(0,0,0,.05);
+}
+
+.mov-tabela-container table {
+    min-width: 850px;
+    margin: 0;
+}
+
+.mov-tabela-container thead th {
+    color: #666;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.mov-entrada {
+    color: #198754;
+    font-weight: 700;
+}
+
+.mov-saida {
+    color: #dc3545;
+    font-weight: 700;
+}
+
+.mov-acoes {
+    display: flex;
+    gap: 6px;
+}
+
+.mov-acoes button {
+    border: none;
+    border-radius: 6px;
+    padding: 6px 9px;
+}
+
+.mov-editar {
+    background: #e8f1ff;
+    color: #1769aa;
+}
+
+.mov-excluir {
+    background: #ffe9e9;
+    color: #b42318;
+}
+
+@media (max-width: 900px) {
+    .mov-indicadores {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .mov-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .mov-indicadores {
+        grid-template-columns: 1fr;
+    }
+
+    .mov-filtros {
+        flex-direction: column;
+    }
+
+    .mov-filtros input,
+    .mov-filtros select {
+        width: 100%;
+    }
+}
+
+
+/* Modal de movimentações */
+#modalMovimentacao {
+    z-index: 1055;
+}
+
+.modal-backdrop {
+    z-index: 1050;
+}
+
+#modalMovimentacao .modal-content {
+    pointer-events: auto;
+}
+
+#modalMovimentacao input,
+#modalMovimentacao select,
+#modalMovimentacao textarea,
+#modalMovimentacao button {
+    pointer-events: auto !important;
+    position: relative;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+#modalHistoricoMovimentacao {
+    z-index: 1060;
+}
+
+#modalHistoricoMovimentacao .modal-content {
+    border: none;
+    border-radius: 12px;
+}
+
+#modalHistoricoMovimentacao .modal-body {
+    max-height: 65vh;
+    overflow-y: auto;
+}
+
